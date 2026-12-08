@@ -8,8 +8,8 @@
   <rect x="0" y="22" width="5" height="26" fill="#e63946"/>
   <text x="26" y="42" font-size="19" font-weight="800" fill="#e63946">Training Log</text>
 
-  <g class="row" style="animation-delay:0.00s"><text x="28" y="80" font-size="14" fill="#e9c46a">⚔</text><text x="52" y="80" font-size="14" fill="#cbbcae">Contributions (2026)</text><text x="392" y="80" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">753</text></g>
-  <g class="row" style="animation-delay:0.12s"><text x="28" y="105" font-size="14" fill="#e9c46a">✦</text><text x="52" y="105" font-size="14" fill="#cbbcae">Commits (2026)</text><text x="392" y="105" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">277</text></g>
+  <g class="row" style="animation-delay:0.00s"><text x="28" y="80" font-size="14" fill="#e9c46a">⚔</text><text x="52" y="80" font-size="14" fill="#cbbcae">Contributions (2026)</text><text x="392" y="80" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">754</text></g>
+  <g class="row" style="animation-delay:0.12s"><text x="28" y="105" font-size="14" fill="#e9c46a">✦</text><text x="52" y="105" font-size="14" fill="#cbbcae">Commits (2026)</text><text x="392" y="105" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">278</text></g>
   <g class="row" style="animation-delay:0.24s"><text x="28" y="130" font-size="14" fill="#e9c46a">⛩</text><text x="52" y="130" font-size="14" fill="#cbbcae">Pull requests</text><text x="392" y="130" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">56</text></g>
   <g class="row" style="animation-delay:0.36s"><text x="28" y="155" font-size="14" fill="#e9c46a">✎</text><text x="52" y="155" font-size="14" fill="#cbbcae">Issues</text><text x="392" y="155" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">1</text></g>
   <g class="row" style="animation-delay:0.48s"><text x="28" y="180" font-size="14" fill="#e9c46a">🏯</text><text x="52" y="180" font-size="14" fill="#cbbcae">Public repos</text><text x="392" y="180" font-size="15" font-weight="700" fill="#f5ebe0" text-anchor="end">33</text></g>
