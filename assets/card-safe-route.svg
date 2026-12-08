@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img" aria-label="Safe Route">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120709"/><stop offset="1" stop-color="#1e0a0f"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .edge { animation: shine 3.5s ease-in-out infinite; }
+      @keyframes shine { 0%,100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.9; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="188" rx="14" fill="url(#bg)"/>
+  <rect class="edge" x="1" y="1" width="478" height="188" rx="14" fill="none" stroke="#e63946" stroke-width="1.5"/>
+  <text x="440" y="166" font-size="110" fill="#e63946" fill-opacity="0.07" text-anchor="middle">伍</text>
+  <rect x="0" y="22" width="5" height="30" fill="#e63946"/>
+  <text x="28" y="46" font-size="24" font-weight="800" fill="#f5ebe0">Safe Route</text>
+  
+  <text x="28" y="84" font-size="14" fill="#cbbcae">Navigation that puts safety ahead of</text>
+  <text x="28" y="106" font-size="14" fill="#cbbcae">shortcuts, with hazards mapped live.</text>
+  <rect x="28" y="140" width="54" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="55" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">React</text><rect x="90.0" y="140" width="77" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="128" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">Tailwind</text><rect x="174.8" y="140" width="69" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="209" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">Leaflet</text><rect x="252.0" y="140" width="69" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="287" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">Express</text>
+</svg>

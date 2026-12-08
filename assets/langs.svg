@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" role="img" aria-label="Top languages">
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .row { animation: rise .6s ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  </style>
+  <rect x="1" y="1" width="418" height="228" rx="14" fill="#120709" stroke="#e63946" stroke-opacity=".7" stroke-width="1.5"/>
+  <rect x="0" y="22" width="5" height="26" fill="#e63946"/>
+  <text x="26" y="42" font-size="19" font-weight="800" fill="#e63946">Weapons of Choice</text>
+
+  <clipPath id="bar"><rect x="28" y="64" width="364" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="28.0" y="64" width="136.3" height="10" fill="#f1e05a"/>
+<rect x="163.8" y="64" width="86.6" height="10" fill="#3178c6"/>
+<rect x="249.9" y="64" width="54.5" height="10" fill="#A97BFF"/>
+<rect x="303.9" y="64" width="40.3" height="10" fill="#e34c26"/>
+<rect x="343.7" y="64" width="25.8" height="10" fill="#3572A5"/>
+<rect x="368.9" y="64" width="11.1" height="10" fill="#663399"/>
+<rect x="379.5" y="64" width="9.3" height="10" fill="#b07219"/>
+<rect x="388.3" y="64" width="4.2" height="10" fill="#f34b7d"/>
+</g>
+  <g class="row" style="animation-delay:0.00s"><circle cx="34" cy="99" r="5" fill="#f1e05a"/><text x="48" y="104" font-size="14" fill="#f5ebe0">JavaScript</text><text x="204" y="104" font-size="13" fill="#cbbcae" text-anchor="end">37.3%</text></g>
+  <g class="row" style="animation-delay:0.08s"><circle cx="224" cy="99" r="5" fill="#3178c6"/><text x="238" y="104" font-size="14" fill="#f5ebe0">TypeScript</text><text x="394" y="104" font-size="13" fill="#cbbcae" text-anchor="end">23.7%</text></g>
+  <g class="row" style="animation-delay:0.16s"><circle cx="34" cy="129" r="5" fill="#A97BFF"/><text x="48" y="134" font-size="14" fill="#f5ebe0">Kotlin</text><text x="204" y="134" font-size="13" fill="#cbbcae" text-anchor="end">14.8%</text></g>
+  <g class="row" style="animation-delay:0.24s"><circle cx="224" cy="129" r="5" fill="#e34c26"/><text x="238" y="134" font-size="14" fill="#f5ebe0">HTML</text><text x="394" y="134" font-size="13" fill="#cbbcae" text-anchor="end">10.9%</text></g>
+  <g class="row" style="animation-delay:0.32s"><circle cx="34" cy="159" r="5" fill="#3572A5"/><text x="48" y="164" font-size="14" fill="#f5ebe0">Python</text><text x="204" y="164" font-size="13" fill="#cbbcae" text-anchor="end">6.9%</text></g>
+  <g class="row" style="animation-delay:0.40s"><circle cx="224" cy="159" r="5" fill="#663399"/><text x="238" y="164" font-size="14" fill="#f5ebe0">CSS</text><text x="394" y="164" font-size="13" fill="#cbbcae" text-anchor="end">2.9%</text></g>
+  <g class="row" style="animation-delay:0.48s"><circle cx="34" cy="189" r="5" fill="#b07219"/><text x="48" y="194" font-size="14" fill="#f5ebe0">Java</text><text x="204" y="194" font-size="13" fill="#cbbcae" text-anchor="end">2.4%</text></g>
+  <g class="row" style="animation-delay:0.56s"><circle cx="224" cy="189" r="5" fill="#f34b7d"/><text x="238" y="194" font-size="14" fill="#f5ebe0">C++</text><text x="394" y="194" font-size="13" fill="#cbbcae" text-anchor="end">1.0%</text></g>
+</svg>

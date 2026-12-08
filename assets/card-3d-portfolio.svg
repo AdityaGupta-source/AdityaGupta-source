@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img" aria-label="3D Portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120709"/><stop offset="1" stop-color="#1e0a0f"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .edge { animation: shine 3.5s ease-in-out infinite; }
+      @keyframes shine { 0%,100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.9; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="188" rx="14" fill="url(#bg)"/>
+  <rect class="edge" x="1" y="1" width="478" height="188" rx="14" fill="none" stroke="#e63946" stroke-width="1.5"/>
+  <text x="440" y="166" font-size="110" fill="#e63946" fill-opacity="0.07" text-anchor="middle">壱</text>
+  <rect x="0" y="22" width="5" height="30" fill="#e63946"/>
+  <text x="28" y="46" font-size="24" font-weight="800" fill="#f5ebe0">3D Portfolio</text>
+  <rect x="400" y="26" width="52" height="22" rx="4" fill="#e63946"/><text x="426" y="41" font-size="11" font-weight="700" letter-spacing="1.5" fill="#0b0608" text-anchor="middle">LIVE</text>
+  <text x="28" y="84" font-size="14" fill="#cbbcae">A portfolio you explore as a 3D ninja</text>
+  <text x="28" y="106" font-size="14" fill="#cbbcae">village. Each building is a resume section.</text>
+  <rect x="28" y="140" width="54" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="55" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">React</text><rect x="90.0" y="140" width="92" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="136" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">TypeScript</text><rect x="190.0" y="140" width="39" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="209" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">R3F</text><rect x="236.8" y="140" width="69" height="24" rx="12" fill="#2a0c12" stroke="#e63946" stroke-opacity="0.5"/><text x="271" y="156" font-size="12" fill="#f5ebe0" text-anchor="middle">Blender</text>
+</svg>

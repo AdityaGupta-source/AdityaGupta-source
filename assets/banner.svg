@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aditya Gupta - Full-stack developer, AI/ML learner">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07060a"/>
+      <stop offset="0.65" stop-color="#1a0a10"/>
+      <stop offset="1" stop-color="#2a0c12"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e63946" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b6b"/>
+      <stop offset="1" stop-color="#a4161a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5ebe0"/>
+      <stop offset="1" stop-color="#e9c46a"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="petal"><path d="M0 0 C4 -6 10 -4 8 2 C6 7 1 6 0 0 Z" fill="#ff8fa3"/></g>
+    <style>
+      text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .p { animation: fall linear infinite; opacity: 0.85; }
+      @keyframes fall {
+        0%   { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
+        10%  { opacity: 0.9; }
+        100% { transform: translate(-140px, 360px) rotate(540deg); opacity: 0; }
+      }
+      .fade { animation: fadein 1.6s ease-out both; }
+      .fade2 { animation: fadein 1.6s 0.6s ease-out both; }
+      @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .glowpulse { animation: pulse 4s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 0.7; } 50% { opacity: 1; } }
+      .mist1 { animation: drift 26s linear infinite; }
+      .mist2 { animation: drift 34s linear infinite reverse; }
+      @keyframes drift { from { transform: translateX(-300px); } to { transform: translateX(300px); } }
+      .ff { animation: blink ease-in-out infinite; }
+      @keyframes blink { 0%,100% { opacity: 0; } 50% { opacity: 1; } }
+      .ninja { animation: land 1.4s .4s cubic-bezier(.2,.9,.3,1.2) both; }
+      @keyframes land { from { opacity: 0; transform: translateY(-40px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#f5ebe0" opacity="0.6">
+    <circle cx="80" cy="40" r="1.2"/><circle cx="210" cy="90" r="1"/><circle cx="340" cy="30" r="1.4"/>
+    <circle cx="520" cy="60" r="1"/><circle cx="640" cy="25" r="1.3"/><circle cx="760" cy="80" r="1"/>
+    <circle cx="1100" cy="40" r="1.2"/><circle cx="1160" cy="110" r="1"/><circle cx="1050" cy="200" r="1"/>
+    <circle cx="450" cy="120" r="0.9"/><circle cx="150" cy="150" r="0.9"/>
+  </g>
+
+  <!-- blood moon -->
+  <circle class="glowpulse" cx="930" cy="120" r="150" fill="url(#moonGlow)"/>
+  <circle cx="930" cy="120" r="84" fill="url(#moon)"/>
+  <circle cx="900" cy="96" r="11" fill="#8d0f14" opacity="0.3"/>
+  <circle cx="962" cy="92" r="7" fill="#8d0f14" opacity="0.25"/>
+
+  <!-- far mountains -->
+  <path d="M0 250 L120 190 L220 235 L360 170 L480 230 L600 185 L740 240 L860 205 L1000 235 L1100 200 L1200 230 L1200 320 L0 320 Z" fill="#2b0f16"/>
+
+  <!-- pagoda -->
+  <g fill="#0b0608" transform="translate(1100 150) scale(.95)">
+    <rect x="28" y="0" width="4" height="14"/>
+    <path d="M6 22 L30 10 L54 22 Z"/><rect x="16" y="22" width="28" height="14"/>
+    <path d="M0 44 L30 30 L60 44 Z"/><rect x="12" y="44" width="36" height="16"/>
+    <path d="M-6 68 L30 52 L66 68 Z"/><rect x="8" y="68" width="44" height="22"/>
+    <path d="M-12 98 L30 80 L72 98 Z"/><rect x="4" y="98" width="52" height="80"/>
+  </g>
+  <!-- torii -->
+  <g fill="#0b0608" transform="translate(640 215) scale(.85)">
+    <path d="M-10 0 Q50 -10 110 0 L106 10 Q50 2 -6 10 Z"/>
+    <rect x="4" y="18" width="92" height="7"/>
+    <rect x="14" y="8" width="8" height="110"/><rect x="78" y="8" width="8" height="110"/>
+  </g>
+
+  <!-- rooftop the ninja stands on -->
+  <g fill="#0b0608">
+    <path d="M808 226 Q930 204 1052 226 L1040 236 L820 236 Z"/>
+    <path d="M846 206 Q930 190 1014 206 L1016 212 Q930 198 844 212 Z"/>
+    <path d="M856 210 L1004 210 L1010 228 L850 228 Z"/>
+    <rect x="852" y="236" width="156" height="90"/>
+    <path d="M840 208 Q834 200 828 200 L834 210 Z"/><path d="M1020 208 Q1026 200 1032 200 L1026 210 Z"/>
+  </g>
+  <!-- warm windows -->
+  <g fill="#e9c46a" opacity=".75">
+    <rect x="880" y="252" width="14" height="18" rx="1"/><rect x="920" y="252" width="14" height="18" rx="1"/>
+    <rect x="966" y="252" width="14" height="18" rx="1"/>
+  </g>
+
+  <!-- the ninja -->
+  <g class="ninja" fill="#0b0608">
+    <!-- scarf / headband tails blowing in the wind -->
+    <path fill="#c1121f">
+      <animate attributeName="d" dur="1.6s" repeatCount="indefinite"
+        values="M936 135 Q958 128 980 138 Q1000 146 1018 136 L1016 142 Q998 152 978 144 Q958 136 937 141 Z;
+                M936 135 Q958 140 980 132 Q1000 126 1018 140 L1015 146 Q998 134 979 138 Q958 146 937 141 Z;
+                M936 135 Q958 128 980 138 Q1000 146 1018 136 L1016 142 Q998 152 978 144 Q958 136 937 141 Z"/>
+    </path>
+    <line x1="914" y1="174" x2="950" y2="122" stroke="#0b0608" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="946" y="120" width="8" height="3" transform="rotate(-55 950 122)"/>
+    <circle cx="930" cy="137" r="9"/>
+    <path d="M921 147 L939 147 L942 174 L918 174 Z"/>
+    <path d="M921 149 L911 167 L915 170 L924 155 Z"/>
+    <path d="M939 149 L949 167 L945 170 L936 155 Z"/>
+    <path d="M920 173 L914 199 L921 199 L929 179 L931 179 L939 199 L946 199 L940 173 Z"/>
+    <rect x="921" y="134" width="18" height="3.5" fill="#c1121f"/>
+  </g>
+
+  <!-- near hills -->
+  <path d="M0 285 Q200 250 420 280 T820 285 L820 320 L0 320 Z" fill="#0b0608"/>
+  <path d="M1040 300 Q1120 280 1200 290 L1200 320 L1040 320 Z" fill="#0b0608"/>
+
+  <!-- drifting mist -->
+  <ellipse class="mist1" cx="500" cy="282" rx="420" ry="16" fill="#e63946" opacity=".12" filter="url(#blur)"/>
+  <ellipse class="mist2" cx="800" cy="300" rx="500" ry="14" fill="#f5ebe0" opacity=".07" filter="url(#blur)"/>
+
+  <!-- fireflies -->
+  <g fill="#ffd166" filter="url(#glow)">
+    <circle class="ff" cx="610" cy="250" r="1.8" style="animation-duration:3s"/>
+    <circle class="ff" cx="700" cy="230" r="1.5" style="animation-duration:4s;animation-delay:1s"/>
+    <circle class="ff" cx="780" cy="270" r="1.8" style="animation-duration:3.5s;animation-delay:2s"/>
+    <circle class="ff" cx="1070" cy="250" r="1.5" style="animation-duration:4.5s;animation-delay:.5s"/>
+    <circle class="ff" cx="540" cy="215" r="1.4" style="animation-duration:5s;animation-delay:1.5s"/>
+    <circle class="ff" cx="1150" cy="270" r="1.7" style="animation-duration:3.8s;animation-delay:2.5s"/>
+  </g>
+
+  <!-- sakura branch -->
+  <path d="M0 18 Q90 30 150 70 Q190 95 230 92" stroke="#4a1c24" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M120 52 Q140 30 175 28" stroke="#4a1c24" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#ff8fa3">
+    <circle cx="150" cy="66" r="6"/><circle cx="175" cy="28" r="6"/><circle cx="232" cy="92" r="6"/>
+    <circle cx="95" cy="38" r="5"/><circle cx="200" cy="84" r="5"/><circle cx="60" cy="26" r="5"/>
+  </g>
+  <g fill="#ffd6de"><circle cx="150" cy="66" r="2"/><circle cx="175" cy="28" r="2"/><circle cx="232" cy="92" r="2"/></g>
+
+  <!-- falling petals -->
+  <use href="#petal" class="p" x="180" y="40" style="animation-duration:9s;animation-delay:0s"/>
+  <use href="#petal" class="p" x="320" y="10" style="animation-duration:11s;animation-delay:2s"/>
+  <use href="#petal" class="p" x="470" y="0" style="animation-duration:10s;animation-delay:4s"/>
+  <use href="#petal" class="p" x="620" y="20" style="animation-duration:12s;animation-delay:1s"/>
+  <use href="#petal" class="p" x="760" y="0" style="animation-duration:9.5s;animation-delay:5s"/>
+  <use href="#petal" class="p" x="1080" y="0" style="animation-duration:10.5s;animation-delay:6s"/>
+  <use href="#petal" class="p" x="260" y="0" style="animation-duration:12.5s;animation-delay:7s"/>
+
+  <!-- title -->
+  <g class="fade">
+    <text x="70" y="150" font-size="18" letter-spacing="6" fill="#e63946" font-weight="700">忍 · SHINOBI OF CODE</text>
+    <text x="66" y="212" font-size="68" font-weight="800" letter-spacing="3" fill="url(#title)">ADITYA GUPTA</text>
+  </g>
+  <g class="fade2">
+    <rect x="70" y="230" width="60" height="3" fill="#e63946"/>
+    <text x="70" y="262" font-size="18" letter-spacing="2" fill="#d6c7b8">Full-stack developer  ·  AI/ML learner  ·  C++ competitive programmer</text>
+  </g>
+</svg>

@@ -1,13 +1,90 @@
-<h1 align="center">Hi 👋, I'm Aditya Gupta</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aditya-gupta-110801381" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aditya-gupta-110801381" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Aditya Gupta - Full-stack developer, AI/ML learner" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://senpaiaditya.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E63946&center=true&vCenter=true&width=620&lines=Full-stack+developer+%E2%9A%94%EF%B8%8F;Studying+AI+%2F+Machine+Learning+%F0%9F%A4%96;Building+3D+worlds+for+the+web+%F0%9F%8F%AF;C%2B%2B+competitive+programmer+%F0%9F%A7%A9" alt="Typing intro" />
+  </a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=adityagupta-source&show_icons=true&locale=en&layout=compact" alt="adityagupta-source" /></p>
+<p align="center">
+  <a href="https://senpaiaditya.vercel.app/"><img src="https://img.shields.io/badge/Enter_the_village-e63946?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter the village (portfolio)" /></a>
+  <a href="https://leetcode.com/u/SenpaiAditya"><img src="https://img.shields.io/badge/LeetCode-e63946?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://codolio.com/profile/Aditya21"><img src="https://img.shields.io/badge/%E2%9A%94_Codolio-e63946?style=for-the-badge" alt="Codolio" /></a>
+  <a href="https://www.linkedin.com/in/adityagupta21"><img src="https://img.shields.io/badge/LinkedIn-e63946?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AdityaGupta-source&label=Visitors&color=e63946&style=for-the-badge" alt="Profile views" />
+</p>
 
+<h2>⛩️ 巻ノ一 · The Shinobi</h2>
+
+```js
+const aditya = {
+  role:      "Full-stack developer & CS student",
+  based_in:  "India 🇮🇳",
+  training:  ["AI / Machine Learning", "DSA & competitive programming (C++)"],
+  builds:    ["3D web worlds", "web apps", "mobile apps"],
+  currently: "Turning ideas into things people can actually use",
+};
+```
+
+<h2>🏯 巻ノ二 · Missions</h2>
+
+<p align="center">
+  <a href="https://senpaiaditya.vercel.app/"><img src="./assets/card-3d-portfolio.svg" width="49%" alt="3D Portfolio" /></a>
+  <a href="https://recursensei.vercel.app"><img src="./assets/card-recursensei.svg" width="49%" alt="Recursensei" /></a>
+  <a href="https://github.com/AdityaGupta-source/MamAmie"><img src="./assets/card-mamamie.svg" width="49%" alt="MamAmie" /></a>
+  <a href="https://github.com/AdityaGupta-source/Innotech-26"><img src="./assets/card-scamurai.svg" width="49%" alt="Scamurai" /></a>
+  <a href="https://github.com/AdityaGupta-source/Safe-route-project"><img src="./assets/card-safe-route.svg" width="49%" alt="Safe Route" /></a>
+</p>
+
+<h2>🗡️ 巻ノ三 · Arsenal</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h4>🥷 Languages</h4>
+      <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,js,ts&theme=dark&perline=7" alt="C, C++, Java, Kotlin, Python, JavaScript, TypeScript" />
+    </td>
+    <td align="center" width="50%">
+      <h4>🎨 Frontend</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,threejs&theme=dark&perline=7" alt="HTML, CSS, Tailwind, React, Next.js, Three.js" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h4>⚙️ Backend &amp; Databases</h4>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,supabase,postgres,sqlite&theme=dark&perline=7" alt="Node.js, Express, FastAPI, Prisma, Supabase, PostgreSQL, SQLite" />
+    </td>
+    <td align="center">
+      <h4>🤖 AI / Machine Learning</h4>
+      <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&theme=dark&perline=7" alt="Python, scikit-learn, PyTorch" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h4>📱 Mobile &amp; IoT</h4>
+      <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio,arduino&theme=dark&perline=7" alt="React Native, Kotlin, Android Studio, Arduino (ESP32)" />
+    </td>
+    <td align="center">
+      <h4>🏯 3D &amp; Tools</h4>
+      <img src="https://skillicons.dev/icons?i=blender,git,github,vercel,vscode&theme=dark&perline=7" alt="Blender, Git, GitHub, Vercel, VS Code" />
+    </td>
+  </tr>
+</table>
+
+<h2>🔥 巻ノ四 · Training Log</h2>
+
+<p align="center">
+  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./assets/langs.svg" width="49%" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AdityaGupta-source&background=120709&border=e63946&ring=e63946&fire=e9c46a&currStreakNum=f5ebe0&sideNums=f5ebe0&currStreakLabel=e63946&sideLabels=cbbcae&dates=cbbcae&border_radius=14" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AdityaGupta-source/AdityaGupta-source/output/snake.svg" alt="Contribution snake" />
+</p>
+
+<p align="center"><sub>🌸 “A shinobi is one who endures.” — keep shipping. 🌸</sub></p>
