@@ -33,7 +33,7 @@ const aditya = {
 <p align="center">
   <a href="https://senpaiaditya.vercel.app/"><img src="./assets/card-3d-portfolio.svg" width="49%" alt="3D Portfolio" /></a>
   <a href="https://recursensei.vercel.app"><img src="./assets/card-recursensei.svg" width="49%" alt="Recursensei" /></a>
-  <a href="https://github.com/AdityaGupta-source/MamAmie"><img src="./assets/card-mamamie.svg" width="49%" alt="MamAmie" /></a>
+  <a href="https://mamamie.vercel.app/"><img src="./assets/card-mamamie.svg" width="49%" alt="MamAmie" /></a>
   <a href="https://github.com/AdityaGupta-source/Innotech-26"><img src="./assets/card-scamurai.svg" width="49%" alt="Scamurai" /></a>
   <a href="https://github.com/AdityaGupta-source/Safe-route-project"><img src="./assets/card-safe-route.svg" width="49%" alt="Safe Route" /></a>
 </p>
