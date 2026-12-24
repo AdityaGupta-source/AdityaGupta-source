@@ -38,7 +38,24 @@ const aditya = {
   <a href="https://github.com/AdityaGupta-source/Safe-route-project"><img src="./assets/card-safe-route.svg" width="49%" alt="Safe Route" /></a>
 </p>
 
-<h2>🗡️ 巻ノ三 · Arsenal</h2>
+<h2>🤝 巻ノ三 · Open Source Alliances</h2>
+
+<p align="center">
+  <a href="https://github.com/sugarlabs/musicblocks/pull/11530"><img src="./assets/card-oss-musicblocks.svg" width="49%" alt="Music Blocks by Sugar Labs: merged Pitch Slider fix" /></a>
+  <a href="https://github.com/AmanDevelops/attendance-kiet/pull/65"><img src="./assets/card-oss-attendance.svg" width="49%" alt="attendance-kiet: merged attendance colour fix" /></a>
+</p>
+
+<p align="center"><b>Built with teams</b> · pull requests merged</p>
+
+<p align="center">
+  <a href="https://github.com/moonz-core/MamAmie/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaGupta-source"><img src="https://img.shields.io/badge/MamAmie-22_merged-e63946?style=for-the-badge&labelColor=1e0a0f" alt="MamAmie: 22 merged pull requests" /></a>
+  <a href="https://github.com/Sanchit-Code22/NightShift/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaGupta-source"><img src="https://img.shields.io/badge/NightShift-7_merged-e63946?style=for-the-badge&labelColor=1e0a0f" alt="NightShift: 7 merged pull requests" /></a>
+  <a href="https://github.com/adityasinghin01-hash/GoldGraft/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaGupta-source"><img src="https://img.shields.io/badge/GoldGraft-7_merged-e63946?style=for-the-badge&labelColor=1e0a0f" alt="GoldGraft: 7 merged pull requests" /></a>
+  <a href="https://github.com/K2976/SIH-26/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaGupta-source"><img src="https://img.shields.io/badge/SIH--26-4_merged-e63946?style=for-the-badge&labelColor=1e0a0f" alt="SIH-26: 4 merged pull requests" /></a>
+  <a href="https://github.com/harshgupta751/CP-BYTE-29/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaGupta-source"><img src="https://img.shields.io/badge/CP--BYTE--29-4_merged-e63946?style=for-the-badge&labelColor=1e0a0f" alt="CP-BYTE-29: 4 merged pull requests" /></a>
+</p>
+
+<h2>🗡️ 巻ノ四 · Arsenal</h2>
 
 <table align="center">
   <tr>
@@ -73,7 +90,7 @@ const aditya = {
   </tr>
 </table>
 
-<h2>🔥 巻ノ四 · Training Log</h2>
+<h2>🔥 巻ノ五 · Training Log</h2>
 
 <p align="center">
   <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
